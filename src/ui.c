@@ -70,7 +70,7 @@ static void show_top_errors(const LogEntry logs[], int count) {
         printf("│ Ошибок (ERROR) в журнале не найдено.           │\n");
     } else {
         for (int i = 0; i < n; i++) {
-            printf("│ %d. %-35.35s (%3d) │\n", i + 1, top[i].message, top[i].count);
+            printf("│ %d. %s (%d шт.)\n", i + 1, top[i].message, top[i].count);
         }
     }
     printf("└────────────────────────────────────────────────┘\n");
