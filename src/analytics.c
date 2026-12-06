@@ -50,3 +50,4 @@ int get_top_errors(const LogEntry logs[], int count, ErrorStat top[], int max_to
     for (int i = 0; i < res; i++) top[i] = all[i];
     return res;
 }
+
